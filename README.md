@@ -58,7 +58,7 @@ A sensor-based environmental monitoring project exploring real-time pollution-re
 </td>
 <td width="50%" valign="top">
 
-### Document Automation
+### Resume Automation
 **Dynamic Resume Generator**
 
 A web-based tool for generating structured resumes and exporting them to PDF.
