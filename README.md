@@ -1,4 +1,4 @@
-# Hi 👋, I'm Talari Rohith
+# Hi 👋, I'm Rohith
 
 ### 🎓 B.Tech CSE (AI & ML) Student | Python Developer | AI Enthusiast | Software Engineer
 
